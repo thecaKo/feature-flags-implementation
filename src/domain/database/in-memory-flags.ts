@@ -8,7 +8,7 @@ export class InMemoryFlags {
   }
 
   findByKey(key: string) {
-    return this.items.find((item) => (item.key = key));
+    return this.items.find((item) => item.key === key);
   }
 
   create(data: FlagDTO) {
